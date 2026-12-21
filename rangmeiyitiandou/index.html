@@ -1,0 +1,846 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日妺妺_日妺妺生活方式品牌_日妺妺品质日常体验</title>
+<meta name="description" content="日妺妺是专注日常品质体验的生活方式品牌，官方展示日妺妺系列产品、设计理念、品牌故事、资讯与常见问题，陪你经营从容美好的每一天。">
+<meta name="keywords" content="日妺妺,日妺妺品牌,日妺妺生活方式,日妺妺产品">
+<meta name="theme-color" content="#2f6f6b">
+<link rel="canonical" href="https://www.rimomo.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="日妺妺_日妺妺生活方式品牌_日妺妺品质日常体验">
+<meta property="og:description" content="日妺妺官方品牌站，专注日常品质体验，从产品到服务，陪你经营从容美好的每一天。">
+<style>
+:root{
+  --brand:#2f6f6b;
+  --brand-dark:#1f4e4b;
+  --brand-light:#d7ebe8;
+  --accent:#d98c5f;
+  --accent-soft:#fbe9dc;
+  --ink:#1e2b2a;
+  --ink-soft:#4c5f5d;
+  --line:#e2ecea;
+  --bg:#f7fbfa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,78,75,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+button{font:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:60;background:rgba(247,251,250,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.3rem;
+  color:var(--brand-dark);letter-spacing:.04em;flex:0 0 auto;
+}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#4fa39d);color:#fff;font-size:1rem;
+}
+nav.main{margin-left:auto;}
+nav.main ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0;}
+nav.main a{
+  display:block;padding:.5rem .8rem;border-radius:99px;color:var(--ink-soft);font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus{background:var(--brand-light);color:var(--brand-dark);}
+nav.main a.active{background:var(--brand);color:#fff;}
+.burger{
+  display:none;margin-left:auto;width:2.6rem;height:2.6rem;border:1px solid var(--line);
+  background:#fff;border-radius:12px;align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.burger span{display:block;width:1.1rem;height:2px;background:var(--brand-dark);border-radius:2px;transition:.25s;}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(900px 420px at 88% -10%,var(--brand-light),transparent 70%),
+  radial-gradient(700px 380px at 5% 110%,var(--accent-soft),transparent 65%);
+  padding:3.6rem 0 3.2rem;border-bottom:1px solid var(--line);}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.6rem;align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.82rem;font-weight:700;
+  color:var(--brand-dark);background:#fff;border:1px solid var(--line);
+  padding:.35rem .85rem;border-radius:99px;box-shadow:var(--shadow);
+}
+h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.25;margin:1.1rem 0 .9rem;letter-spacing:.01em;}
+h1 em{font-style:normal;color:var(--brand);}
+.lead{font-size:1.06rem;color:var(--ink-soft);max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.7rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.78rem 1.5rem;border-radius:99px;
+  border:1px solid transparent;font-weight:700;font-size:.96rem;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(47,111,107,.28);}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);}
+.hero-figure{position:relative;}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);}
+.float-card{
+  position:absolute;left:-1.2rem;bottom:-1.2rem;background:#fff;border-radius:14px;padding:.85rem 1.1rem;
+  box-shadow:var(--shadow);border:1px solid var(--line);display:flex;align-items:center;gap:.7rem;max-width:16rem;
+}
+.float-card strong{display:block;font-size:.95rem;}
+.float-card small{color:var(--ink-soft);font-size:.78rem;}
+.stat-row{display:flex;gap:1.8rem;flex-wrap:wrap;margin-top:2.2rem;padding-top:1.5rem;border-top:1px dashed var(--line);}
+.stat-row div strong{font-size:1.5rem;color:var(--brand-dark);display:block;line-height:1.2;}
+.stat-row div span{font-size:.82rem;color:var(--ink-soft);}
+
+/* Sections */
+section{padding:3.6rem 0;}
+.sec-head{max-width:44rem;margin-bottom:2rem;}
+.sec-head .tag{
+  font-size:.78rem;font-weight:700;letter-spacing:.16em;color:var(--accent);
+  text-transform:uppercase;
+}
+h2{font-size:clamp(1.45rem,2.7vw,2rem);margin:.4rem 0 .7rem;line-height:1.3;}
+h3{font-size:1.12rem;margin:.2rem 0 .5rem;}
+.sec-head p{color:var(--ink-soft);margin:0;}
+
+/* Featue grid */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  box-shadow:0 4px 16px rgba(31,78,75,.04);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cfe4e1;}
+.card .ico{
+  width:2.6rem;height:2.6rem;border-radius:14px;display:grid;place-items:center;font-size:1.2rem;
+  background:var(--brand-light);color:var(--brand-dark);margin-bottom:.9rem;
+}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+
+/* filter tools */
+.tools{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);padding:.45rem 1.05rem;
+  border-radius:99px;font-size:.88rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem;border:1px solid var(--line);
+  background:#fff;border-radius:99px;padding:.35rem .5rem .35rem .9rem;}
+.search-box input{border:0;outline:0;font-size:.9rem;padding:.25rem;width:11rem;background:transparent;color:var(--ink);}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:99px;padding:.35rem .9rem;font-size:.85rem;}
+.hint{font-size:.86rem;color:var(--ink-soft);margin:-.6rem 0 1.2rem;min-height:1.4em;}
+
+/* product grid */
+.prod-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.prod{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.prod:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.prod img{aspect-ratio:4/3;object-fit:cover;}
+.prod .body{padding:1.1rem 1.2rem 1.25rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.prod .meta{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.08em;}
+.prod p{margin:0;color:var(--ink-soft);font-size:.9rem;flex:1;}
+.prod .foot{display:flex;align-items:center;gap:.6rem;margin-top:.6rem;}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:99px;padding:.35rem .85rem;
+  font-size:.82rem;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.like-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#a2521f;}
+.fav-btn.on{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+
+/* story */
+.story{display:grid;grid-template-columns:.95fr 1.05fr;gap:2.4rem;align-items:center;}
+.story img{border-radius:20px;box-shadow:var(--shadow);}
+.story h3{font-size:1.2rem;}
+.story p{color:var(--ink-soft);}
+.timeline{list-style:none;margin:1.4rem 0 0;padding:0;display:grid;gap:.9rem;}
+.timeline li{display:flex;gap:.9rem;align-items:flex-start;font-size:.94rem;color:var(--ink-soft);}
+.timeline b{
+  flex:0 0 auto;background:var(--brand-light);color:var(--brand-dark);border-radius:8px;
+  padding:.15rem .55rem;font-size:.82rem;
+}
+
+/* news */
+.news-list{display:grid;gap:1rem;}
+.news{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.4rem;
+  display:grid;grid-template-columns:auto 1fr auto;gap:1.1rem;align-items:center;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news:hover{border-color:#cfe4e1;box-shadow:var(--shadow);}
+.news .date{font-size:.8rem;color:var(--accent);font-weight:700;writing-mode:vertical-rl;letter-spacing:.1em;}
+.news p{margin:.25rem 0 0;font-size:.92rem;color:var(--ink-soft);}
+.copy-link{border:1px solid var(--line);background:#fff;border-radius:99px;padding:.4rem .9rem;font-size:.8rem;color:var(--ink-soft);}
+.copy-link:hover{border-color:var(--brand);color:var(--brand-dark);}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem .2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details.faq[open]{border-color:#cfe4e1;box-shadow:var(--shadow);}
+details.faq summary{
+  cursor:pointer;list-style:none;padding:1rem 1.2rem;font-weight:700;display:flex;
+  align-items:center;justify-content:space-between;gap:1rem;font-size:.98rem;
+}
+details.faq summary::-webkit-details-marker{display:none;}
+details.faq summary::after{
+  content:"+";font-size:1.3rem;color:var(--brand);line-height:1;transition:transform .2s;
+}
+details.faq[open] summary::after{content:"–";transform:rotate(180deg);}
+details.faq .ans{padding:0 1.2rem 1.15rem;color:var(--ink-soft);font-size:.93rem;}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 55%,#4fa39d);
+  color:#fff;border-radius:24px;padding:2.6rem;display:grid;grid-template-columns:1.2fr .8fr;
+  gap:2rem;align-items:center;box-shadow:var(--shadow);
+}
+.cta h2{color:#fff;margin-top:0;}
+.cta p{color:rgba(255,255,255,.88);margin:0 0 1.3rem;}
+.cta .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 8px 22px rgba(0,0,0,.18);}
+.cta .btn-primary:hover{background:#f1f7f6;color:var(--brand-dark);}
+.cta aside{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:18px;padding:1.3rem;}
+.cta aside h3{color:#fff;margin-top:0;}
+.cta aside ul{margin:.5rem 0 0;padding-left:1.1rem;color:rgba(255,255,255,.9);font-size:.9rem;}
+
+/* footer */
+footer{border-top:1px solid var(--line);background:#fff;padding:2.4rem 0 3rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.foot-grid h3{font-size:.95rem;}
+.foot-grid ul{list-style:none;margin:.5rem 0 0;padding:0;display:grid;gap:.45rem;font-size:.88rem;color:var(--ink-soft);}
+.foot-grid a:hover{text-decoration:underline;}
+.foot-about p{color:var(--ink-soft);font-size:.9rem;max-width:24rem;}
+.foot-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;margin-top:2rem;padding-top:1.2rem;border-top:1px solid var(--line);font-size:.82rem;color:var(--ink-soft);}
+
+/* toast & modal & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);opacity:0;pointer-events:none;
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:99px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.22);transition:.28s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,40,38,.55);display:none;place-items:center;z-index:100;padding:1.2rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:20px;max-width:30rem;width:100%;padding:1.8rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0;font-size:1.2rem;}
+.modal p,.modal li{color:var(--ink-soft);font-size:.93rem;}
+.modal .close{
+  display:block;margin:1.2rem 0 0 auto;border:1px solid var(--line);background:#fff;border-radius:99px;
+  padding:.5rem 1.2rem;color:var(--brand-dark);font-weight:700;
+}
+.modal input{
+  width:100%;padding:.7rem .9rem;border:1px solid var(--line);border-radius:12px;
+  font-size:.92rem;margin:.5rem 0 1rem;color:var(--ink);
+}
+.modal label{font-size:.86rem;font-weight:700;color:var(--ink-soft);}
+.modal .ok{border:0;background:var(--brand);color:#fff;border-radius:99px;padding:.6rem 1.3rem;font-weight:700;}
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;display:grid;place-items:center;font-size:1.05rem;
+  box-shadow:0 10px 24px rgba(47,111,107,.35);opacity:0;pointer-events:none;transition:.25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.in{opacity:1;transform:none;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .feature-grid,.prod-grid{grid-template-columns:repeat(2,1fr);}
+  .hero-grid,.story,.cta{grid-template-columns:1fr;}
+  .float-card{position:static;margin-top:1rem;max-width:none;}
+  .sec-head{max-width:none;}
+}
+@media (max-width:768px){
+  body{font-size:.97rem;}
+  .burger{display:flex;}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;margin:0;padding:.6rem 1.2rem 1rem;
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:.1rem;}
+  nav.main a{padding:.7rem .6rem;border-radius:10px;}
+  .feature-grid,.prod-grid{grid-template-columns:1fr;}
+  .news{grid-template-columns:1fr auto;}
+  .news .date{writing-mode:horizontal-tb;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  section{padding:2.6rem 0;}
+  .cta{padding:1.8rem;}
+}
+@media (max-width:420px){
+  .foot-grid{grid-template-columns:1fr;}
+  .stat-row{gap:1.2rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+  .reveal{opacity:1;transform:none;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="日妺妺品牌首页">
+      <span class="logo-mark" aria-hidden="true">日</span>日妺妺
+    </a>
+    <button class="burger" id="burger" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#philosophy">品牌理念</a></li>
+        <li><a href="#series">日妺妺系列</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#news">品牌资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">✦ 日妺妺 · 日常品质生活提案</span>
+        <h1>让每一天都值得被<em>认真对待</em>的<em>日妺妺</em></h1>
+        <p class="lead">日妺妺是一个围绕日常品质体验打造的生活方式品牌。我们从使用者每天真实的动作出发，把材质、比例与细节反复推敲，做出经得起长期使用、也经得起细看的产品与内容，让你在忙碌的节奏里依然拥有一份从容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#series">浏览日妺妺系列 ↓</a>
+          <a class="btn btn-ghost" href="#story">了解品牌故事</a>
+        </div>
+        <div class="stat-row">
+          <div><strong>6</strong><span>年深耕日常用品研发</span></div>
+          <div><strong>42</strong><span>款日妺妺在售产品</span></div>
+          <div><strong>18万+</strong><span>用户选择日妺妺</span></div>
+          <div><strong>4.9</strong><span>用户综合评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1000&q=70" alt="日妺妺品牌空间中陈列的日常品质生活用品与柔和自然光" width="1000" height="750" loading="eager">
+        <figcaption class="float-card">
+          <span class="ico" aria-hidden="true" style="width:2.2rem;height:2.2rem;border-radius:10px;display:grid;place-items:center;background:var(--brand-light);color:var(--brand-dark)">✓</span>
+          <span><strong>日妺妺品质承诺</strong><small>材质可追溯 · 30 天无忧换</small></span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="philosophy" class="reveal">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Philosophy</span>
+        <h2>日妺妺的三条品牌准则</h2>
+        <p>日妺妺不做堆砌参数的产品，也不追逐短暂的流行。我们把品牌的意义落在三件具体的事情上：用起来顺手、看起来舒服、放久了依然喜欢。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="card">
+          <div class="ico" aria-hidden="true">☀</div>
+          <h3>从一天里的真实动作出发</h3>
+          <p>日妺妺团队每年进行超过 300 次使用行为记录，从清晨的洗漱、午后的整理到夜晚的收纳，观察手指的力度、身体的姿态与空间的边界，再决定一款产品该长什么样。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>克制的材质与诚实的设计</h3>
+          <p>日妺妺坚持在看得见和看不见的地方使用同一标准：可追溯的原材料、经过验证的结构强度、不掩饰使用痕迹的表面处理。设计上减少装饰，把注意力留给手感与耐久。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">❋</div>
+          <h3>可延续的服务关系</h3>
+          <p>日妺妺提供长期配件补给与清洁保养咨询，产品在使用周期结束后可寄回参与材料回收。我们更愿意把一次购买看作一段关系的开始，而不是终点。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="series" class="reveal">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Series</span>
+        <h2>日妺妺在售系列与分类</h2>
+        <p>按使用场景划分的日妺妺产品线，覆盖洗漱、厨房、桌案与收纳四个日常区域。点击标签筛选，或输入关键词快速查找你需要的日妺妺单品。</p>
+      </div>
+
+      <div class="tools" role="group" aria-label="产品筛选">
+        <button class="chip on" data-filter="all">全部</button>
+        <button class="chip" data-filter="wash">洗漱</button>
+        <button class="chip" data-filter="kitchen">厨房</button>
+        <button class="chip" data-filter="desk">桌案</button>
+        <button class="chip" data-filter="store">收纳</button>
+        <form class="search-box" id="searchForm" role="search">
+          <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px">搜索日妺妺产品</label>
+          <input id="searchInput" type="search" placeholder="搜索日妺妺产品，如“陶瓷杯”">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+      <p class="hint" id="searchHint" aria-live="polite"></p>
+
+      <div class="prod-grid" id="prodGrid">
+        <article class="prod" data-cat="wash" data-name="日妺妺云感漱口杯 陶瓷">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=70" alt="日妺妺云感漱口杯陶瓷单品放在洗漱台台面上" loading="lazy" width="800" height="600">
+          <div class="body">
+            <span class="meta">洗漱 · 陶瓷</span>
+            <h3>日妺妺云感漱口杯</h3>
+            <p>哑光釉面握感温润，杯壁加厚减少磕碰声，杯底做防积水弧面，长期放置在潮湿台面也不易留痕。</p>
+            <div class="foot">
+              <button class="like-btn" data-like="18" aria-pressed="false">♥ <span>18</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="kitchen" data-name="日妺妺慢味木柄汤勺">
+          <img src="https://images.unsplash.com/photo-1556909114-44e3e70034e2?auto=format&fit=crop&w=800&q=70" alt="日妺妺慢味木柄汤勺搭配厨房台面与陶瓷器皿的场景" loading="lazy" width="800" height="600">
+          <div class="body">
+            <span class="meta">厨房 · 木与不锈钢</span>
+            <h3>日妺妺慢味木柄汤勺</h3>
+            <p>勺头圆润不挂汤，木柄经过防滑处理，长时间握持依然轻松。适合日常家常炖煮与汤品盛装。</p>
+            <div class="foot">
+              <button class="like-btn" data-like="26" aria-pressed="false">♥ <span>26</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="desk" data-name="日妺妺静书桌案收纳托盘">
+          <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=70" alt="日妺妺静书桌案收纳托盘放置在书桌上收纳笔与钥匙" loading="lazy" width="800" height="600">
+          <div class="body">
+            <span class="meta">桌案 · 实木</span>
+            <h3>日妺妺静书桌案托盘</h3>
+            <p>浅口分区设计，随手放下钥匙、眼镜与笔，桌面迅速回到清爽状态。边缘倒角处理，触感柔和无棱角。</p>
+            <div class="foot">
+              <button class="like-btn" data-like="31" aria-pressed="false">♥ <span>31</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="store" data-name="日妺妺折叠收纳篮">
+          <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=70" alt="日妺妺折叠收纳篮收纳织物并置于室内一角" loading="lazy" width="800" height="600">
+          <div class="body">
+            <span class="meta">收纳 · 织物</span>
+            <h3>日妺妺折叠收纳篮</h3>
+            <p>厚实编织结构可承重折叠，不用时收起只占一格空间。内衬可拆洗，适用于衣柜、玄关与儿童房。</p>
+            <div class="foot">
+              <button class="like-btn" data-like="14" aria-pressed="false">♥ <span>14</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="kitchen" data-name="日妺妺晨间陶瓷马克杯">
+          <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=800&q=70" alt="日妺妺晨间陶瓷马克杯盛装热饮置于木桌" loading="lazy" width="800" height="600">
+          <div class="body">
+            <span class="meta">厨房 · 陶瓷</span>
+            <h3>日妺妺晨间陶瓷马克杯</h3>
+            <p>杯身弧度贴合掌心，容量适合一杯手冲或热牛奶。底部不上釉，防滑且便于日常清洁。</p>
+            <div class="foot">
+              <button class="like-btn" data-like="22" aria-pressed="false">♥ <span>22</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="wash" data-name="日妺妺柔雾毛巾">
+          <img src="https://images.unsplash.com/photo-1600369671236-e74521d4b6ad?auto=format&fit=crop&w=800&q=70" alt="日妺妺柔雾毛巾叠放在洗漱间浅色台面" loading="lazy" width="800" height="600">
+          <div class="body">
+            <span class="meta">洗漱 · 棉织</span>
+            <h3>日妺妺柔雾毛巾</h3>
+            <p>长绒棉纱线，吸水性好且不易掉毛，多次洗涤后依然保持柔软。提供两种尺寸，适配面盆与浴室。</p>
+            <div class="foot">
+              <button class="like-btn" data-like="19" aria-pressed="false">♥ <span>19</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" class="reveal">
+    <div class="wrap story">
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="日妺妺团队在工作室讨论产品打样与材质细节" loading="lazy" width="900" height="640">
+      </figure>
+      <div>
+        <span class="tag">Story</span>
+        <h2>日妺妺从哪里来</h2>
+        <p>日妺妺创立于城市中的一间小工作室。最初的动机很朴素：我们找不到一款真正贴合日常动作的漱口杯和收纳托盘，于是决定自己做。第一代样品被反复推翻，只因为握起来“还差一点”。</p>
+        <p>六年过去，日妺妺仍然保持小批量、慢节奏的开发方式。每一款产品上市前都要经历三个月以上的真实家庭试用，记录日常使用中出现的摩擦、清洁与摆放问题，再修改到满意为止。</p>
+        <ul class="timeline">
+          <li><b>2020</b><span>日妺妺工作室成立，完成首款漱口杯打样与家庭试用。</span></li>
+          <li><b>2022</b><span>日妺妺建立材质溯源体系，全部产品公开原料与工艺说明。</span></li>
+          <li><b>2024</b><span>推出桌案与收纳系列，形成覆盖四个日常区域的完整产品线。</span></li>
+          <li><b>2026</b><span>日妺妺材料回收计划上线，用户可寄回旧件参与循环再造。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="reveal">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Journal</span>
+        <h2>日妺妺品牌资讯与日常解析</h2>
+        <p>关于材质、工艺与使用方式的记录，帮助你更了解日妺妺所坚持的细节。每条内容都可一键复制链接分享给朋友。</p>
+      </div>
+      <div class="news-list">
+        <article class="news">
+          <span class="date">2026.11</span>
+          <div>
+            <h3>日妺妺新品「静书」桌案托盘进入第二阶段试用</h3>
+            <p>本次试用聚焦边缘倒角与分区深度，团队在 60 个家庭中回收了 214 份使用记录，针对钥匙滑落与眼镜刮擦问题调整了内壁弧度。</p>
+          </div>
+          <button class="copy-link" data-url="https://www.rimomo.example/journal/2026-11">复制链接</button>
+        </article>
+        <article class="news">
+          <span class="date">2026.09</span>
+          <div>
+            <h3>为什么日妺妺坚持在杯底不上釉</h3>
+            <p>不上釉的杯底能够增加摩擦、减少在潮湿台面上的滑动，也便于识别日常使用留下的痕迹。这是日妺妺在“好清洁”与“好用”之间做出的取舍。</p>
+          </div>
+          <button class="copy-link" data-url="https://www.rimomo.example/journal/2026-09">复制链接</button>
+        </article>
+        <article class="news">
+          <span class="date">2026.07</span>
+          <div>
+            <h3>日妺妺材料回收计划：让旧件回到产品线</h3>
+            <p>用户可寄回不再使用的日妺妺陶瓷件与织物件，经过分拣与再处理后重新进入原料环节，全年累计减少废弃材料约 3.2 吨。</p>
+          </div>
+          <button class="copy-link" data-url="https://www.rimomo.example/journal/2026-07">复制链接</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="reveal">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>关于日妺妺的常见问题</h2>
+        <p>购买、保养与售后相关的疑问都可以在这里找到答案；如果仍有问题，欢迎通过页面底部的联系方式与我们取得联系。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>日妺妺产品的开发周期为什么比一般品牌更长？</summary>
+          <div class="ans">日妺妺每款产品都需要经过材质筛选、打样、内部测试与家庭试用四个阶段，其中试用阶段不少于三个月。我们希望确保它在真实使用场景中足够顺手，再交付到用户手中。</div>
+        </details>
+        <details class="faq">
+          <summary>日妺妺陶瓷类产品可以放入洗碗机吗？</summary>
+          <div class="ans">日妺妺陶瓷系列均标注了可使用条件，多数产品支持洗碗机低温清洗。建议避免与硬质餐具直接碰撞，并在取出后用柔软布料擦干杯底不上釉的部分。</div>
+        </details>
+        <details class="faq">
+          <summary>如何参与日妺妺材料回收计划？</summary>
+          <div class="ans">在个人中心提交回收申请后，将旧件清洁打包并寄送至指定回收点即可。经核验后你会获得日妺妺会员积分，积分可用于后续产品兑换与保养服务。</div>
+        </details>
+        <details class="faq">
+          <summary>日妺妺的售后保障包含哪些内容？</summary>
+          <div class="ans">日妺妺提供自签收起 30 天无忧换新服务，以及一年内的非人为损坏维修支持。运输过程中产生的破损可凭开箱记录直接申请补寄，无需二次寄回。</div>
+        </details>
+        <details class="faq">
+          <summary>线下能否体验日妺妺产品？</summary>
+          <div class="ans">日妺妺在多个城市设有合作体验空间，可现场触摸材质、试用器型并咨询搭配建议。体验空间的地址与开放时间会随季度更新，欢迎通过联系我们获取最新信息。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="reveal">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>和日妺妺一起，把日常过得更好</h2>
+          <p>无论你是第一次了解日妺妺，还是希望为家里添置一件长期耐用的生活用品，我们都欢迎你留下联系方式。日妺妺的顾问会在两个工作日内回复，提供基于你日常习惯的搭配建议。</p>
+          <div class="hero-actions" style="margin-top:0">
+            <button class="btn btn-primary" id="openModal">提交咨询 / 投稿入口</button>
+            <a class="btn btn-ghost" href="#series">再次查看日妺妺系列</a>
+          </div>
+        </div>
+        <aside>
+          <h3>日妺妺服务承诺</h3>
+          <ul>
+            <li>两个工作日内回复咨询</li>
+            <li>材质与工艺信息全公开</li>
+            <li>30 天无忧换新保障</li>
+            <li>旧件可寄回参与回收</li>
+            <li>配件长期补给支持</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <h3>日妺妺</h3>
+        <p>日妺妺是专注日常品质体验的生活方式品牌，坚持克制设计、诚实材质与长期服务，让每一天的使用都值得被认真对待。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#philosophy">品牌理念</a></li>
+          <li><a href="#series">日妺妺系列</a></li>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#news">品牌资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系我们</a></li>
+          <li><a href="#series">材质与保养</a></li>
+          <li><a href="#news">回收计划说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注日妺妺</h3>
+        <ul>
+          <li>微信公众号：日妺妺日常</li>
+          <li>小红书：日妺妺</li>
+          <li>邮箱：hello@rimomo.example</li>
+          <li>服务时间：周一至周五 9:30–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 日妺妺品牌 保留所有权利</span>
+      <span>本页为日妺妺品牌官方展示页面</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提交咨询 / 投稿入口</h3>
+    <p>填写以下信息，日妺妺顾问会在两个工作日内与你联系。如果你有好用的日常经验想分享，也可以在此投稿参与日妺妺内容共建。</p>
+    <form id="modalForm">
+      <label for="mName">称呼</label>
+      <input id="mName" type="text" placeholder="如何称呼你" required>
+      <label for="mContact">联系方式</label>
+      <input id="mContact" type="text" placeholder="手机号或邮箱" required>
+      <label for="mNote">想了解或分享的内容</label>
+      <input id="mNote" type="text" placeholder="例如：想了解日妺妺陶瓷杯的保养方式">
+      <button class="ok" type="submit">提交信息</button>
+    </form>
+    <button class="close" id="closeModal">关闭</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"日妺妺",
+  "alternateName":"日妺妺生活方式品牌",
+  "url":"https://www.rimomo.example/",
+  "description":"日妺妺是专注日常品质体验的生活方式品牌，提供洗漱、厨房、桌案与收纳系列产品，并公开材质与工艺信息。",
+  "foundingDate":"2020",
+  "slogan":"让每一天都值得被认真对待",
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"customer service",
+    "email":"hello@rimomo.example",
+    "availableLanguage":["zh-CN"]
+  },
+  "sameAs":["https://www.rimomo.example/journal"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"日妺妺官方网站",
+  "url":"https://www.rimomo.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.rimomo.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var links=Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120;
+    var idx=0;
+    sections.forEach(function(s,i){ if(s&&s.offsetTop<=pos) idx=i; });
+    links.forEach(function(a,i){a.classList.toggle('active',i===idx);});
+    document.getElementById('toTop').classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var prods=Array.prototype.slice.call(document.querySelectorAll('.prod'));
+  var hint=document.getElementById('searchHint');
+  var currentFilter='all';
+  function applyFilter(){
+    var kw=document.getElementById('searchInput').value.trim().toLowerCase();
+    var shown=0;
+    prods.forEach(function(p){
+      var catOk=currentFilter==='all'||p.dataset.cat===currentFilter;
+      var kwOk=!kw||p.dataset.name.toLowerCase().indexOf(kw)>-1||p.textContent.toLowerCase().indexOf(kw)>-1;
+      var ok=catOk&&kwOk;
+      p.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    if(kw){
+      hint.textContent=shown?'已为你在日妺妺系列中找到 '+shown+' 款相关产品':'没有找到匹配的日妺妺产品，试试“杯”“收纳”“陶瓷”等关键词';
+    }else{
+      hint.textContent=currentFilter==='all'?'':'当前显示日妺妺'+chips.find(function(c){return c.dataset.filter===currentFilter;}).textContent+'系列，共 '+shown+' 款';
+    }
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('on');});
+      c.classList.add('on');
+      currentFilter=c.dataset.filter;
+      applyFilter();
+    });
+  });
+  document.getElementById('searchForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    applyFilter();
+  });
+  document.getElementById('searchInput').addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      var span=btn.querySelector('span');
+      var base=parseInt(btn.dataset.like,10);
+      span.textContent=on?base+1:base;
+      showToast(on?'感谢你喜欢这款日妺妺产品':'已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已收藏到你的日妺妺清单':'已移出收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-link').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=btn.dataset.url;
+      function done(){ showToast('链接已复制，快去分享这份日妺妺资讯'); }
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(fallback);
+      }else{ fallback(); }
+      function fallback(){
+        var t=document.createElement('textarea');
+        t.value=url;document.body.appendChild(t);t.select();
+        try{document.execCommand('copy');}catch(e){}
+        document.body.removeChild(t);done();
+      }
+    });
+  });
+
+  /* 弹窗 */
+  var mask=document.getElementById('modalMask');
+  document.getElementById('openModal').addEventListener('click',function(){
+    mask.classList.add('show');
+    document.getElementById('mName').focus();
+  });
+  document.getElementById('closeModal').addEventListener('click',function(){
+    mask.classList.remove('show');
+  });
+  mask.addEventListener('click',function(e){
+    if(e.target===mask) mask.classList.remove('show');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape') mask.classList.remove('show');
+  });
+  document.getElementById('modalForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    mask.classList.remove('show');
+    showToast('已收到你的信息，日妺妺顾问会尽快联系你');
+    e.target.reset();
+  });
+
+  /* 滚动显现 */
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+    });
+  },{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+})();
+</script>
+</body>
+</html>
